@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Highpointing</string>
+    <string name="ft">%s ft</string>
+    <string name="total_elevation">Elevation</string>
+    <string name="total_highpoints">Highpoints</string>
+    <string name="sort_by">Sort By</string>
+    <string name="peak_alpha">Peaks A-Z</string>
+    <string name="elevation_high">Highest Elevation</string>
+    <string name="elevation_low">Lowest Elevation</string>
+    <string name="state_alpha">States A-Z</string>
+    <string name="date">Date Climbed</string>
+    <string name="elevation_ft">Elevation: %s feet</string>
+    <string name="visited">Visited: %s</string>
+</resources>
